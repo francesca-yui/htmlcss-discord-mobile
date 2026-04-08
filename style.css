@@ -2,20 +2,29 @@
     margin: 0px;
     padding: 0px;
     box-sizing: border-box;
-    width: 512px;
 }
 
-header {
-    background-image: url(assets/img/banner.png);
-    background-size: cover;
-    background-repeat: no-repeat;
+body {
+    width: 512px;
+    margin: 0 auto;
+    background-color: #191d7b;
+}
+
+img {
+    margin: 0 auto;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 main {
-    background-image: url(assets/img/background.png);
-    background-repeat: no-repeat;
-    background-position-x: center;
-    background-size: cover;
+    padding: 2em 1em; 
+}
+
+.claim {
+    text-align: center;
+    padding: 4em 1em;
+    width: 100%;
 }
 
 h1 {
@@ -25,47 +34,67 @@ h1 {
 
 p {
     color: white;
+    padding: 1em 0;
 }
 
-.claim{
-    margin: 50em;
-}
-
-.button1 {
+button {
     color: black;
-    text-align: center;
     background-color: white;
-    margin: 0;
-    padding: 1em 2em;
-    border: radius 0.5em;
+    margin-top: 1em;
+    border: none;
+    border-radius: 1em;
+    width: 24em;
+    height: 4em;
+    font-size: medium;    
 }
 
-.button2 {
+.blue {
     color: white;
-    text-align: center;
-    background-color:lightskyblue;
-    margin: 0;
-    padding: 1em 2em;
-    border: radius 0.5em;
+    background-color:#5865f2;
 }
 
 .card {
-    color: white;
-    background-color: lightskyblue;
-    margin: 100em;
-    padding: 50em;
+    background-image: url(assets/img/background.png);
+    background-repeat: no-repeat;
+    background-position-x: center;
+    background-size: cover;
+    text-align: left;
+    padding: 4em 2em;
+    border: none;
+    border-radius: 2em;
+    width : 90%;
+    margin: 0 auto 4em;
+}
+.position1 {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+video {
+    width: 350px;
+    border: none;
+    border-radius: 20px;
+    align-items: center;
+    display: block;
+    width: 100%;
 }
 
 .sigmar-regular {
   font-family: "Sigmar", sans-serif;
-  font-weight: 400;
+  font-weight: 1000;
   font-style: normal;
 }
 
 .dm-sans-100 {
   font-family: "DM Sans", sans-serif;
   font-optical-sizing: auto;
-  font-weight: 100;
+  font-weight: 600;
   font-style: normal;
+  line-height: 1.5;
 }
 
+<video width="350" controls>
+    <source src="assets/video/video_demo.mp4" type="video/mp4">
+    Il tuo browser non supporta il tag video.
+</video>

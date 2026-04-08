@@ -6,6 +6,7 @@
     <title>htmlcss-discord-mobile</title>
 </head>
 <link rel="stylesheet" href="style.css">
+<link rel="icon" href="assets/img/discord_cube.png" type="image/png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,25 +19,38 @@
 <body>
 
     <header>
-        <img src="assets/img/banner.png" alt="banner header">
+        <img src="assets/img/banner.png" alt="banner-header">
     </header>
 
     <main>
         <div class="claim">
-            <h1 class="Sigmar">group chat that's all fun & games</h1>
-            <p class="dm-sans-100">Dsicord is great for playing games and chilling with friends, or even building a worldwide community. Customize your own space to talk, play, and hang out.</p>
-            <button1>Download for Windows</button>
-            <button2>Open Discord in your browser</button>
+            <h1 class="Sigmar">group chat <br> that's all fun & <br> games</h1>
+            <p class="dm-sans-100">Discord is great for playing games and chilling with friends, or even building a worldwide community. Customize your own space to talk, play, and hang out.</p>
+            <button>Download for Windows</button>
+            <button class="blue">Open Discord in your browser</button>
         </div>
         <div class="card">
-            <h1 class="Sigmar">Make your group chats more fun</h1>
+            <div class="position1">
+                <img src="assets/img/discord_cube.png" alt="discord-cube">
+            </div>
+            <span>
+            <h1 class="Sigmar">Make your <br> group chats <br> more fun</h1>
             <p class="dm-sans-100">Use custom emoji, stickers, soundboard effects and more to add your personality to your voice, video, or text chat. Set your avatar and a custom status, and write your own profile to show up in chat your way.</p>
-            <video src="assets/video/video_demo.mp4" type="video/mp4"></video>
+            </span>
+            <video width="350" controls>
+                <source src="assets/video/video_demo.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
         </div>
         <div class="card">
-            <h1 class="Sigmar">Make your group chats more fun</h1>
-            <p class="dm-sans-100">Use custom emoji, stickers, soundboard effects and more to add your personality to your voice, video, or text chat. Set your avatar and a custom status, and write your own profile to show up in chat your way.</p>
-            <video src="assets/video/streamer.mp4" type="video/mp4"></video>
+            <span>
+                <h1 class="Sigmar">Make your <br> group chats <br> more fun</h1>
+                <p class="dm-sans-100">Use custom emoji, stickers, soundboard effects and more to add your personality to your voice, video, or text chat. Set your avatar and a custom status, and write your own profile to show up in chat your way.</p>  
+            </span>
+            <video width="350" controls>
+                <source src="assets/video/streamer.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
         </div>
     </main>    
 
