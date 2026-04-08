@@ -1,0 +1,71 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    width: 512px;
+}
+
+header {
+    background-image: url(assets/img/banner.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+main {
+    background-image: url(assets/img/background.png);
+    background-repeat: no-repeat;
+    background-position-x: center;
+    background-size: cover;
+}
+
+h1 {
+    color: white;
+    text-transform: uppercase;
+}
+
+p {
+    color: white;
+}
+
+.claim{
+    margin: 50em;
+}
+
+.button1 {
+    color: black;
+    text-align: center;
+    background-color: white;
+    margin: 0;
+    padding: 1em 2em;
+    border: radius 0.5em;
+}
+
+.button2 {
+    color: white;
+    text-align: center;
+    background-color:lightskyblue;
+    margin: 0;
+    padding: 1em 2em;
+    border: radius 0.5em;
+}
+
+.card {
+    color: white;
+    background-color: lightskyblue;
+    margin: 100em;
+    padding: 50em;
+}
+
+.sigmar-regular {
+  font-family: "Sigmar", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.dm-sans-100 {
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+}
+
